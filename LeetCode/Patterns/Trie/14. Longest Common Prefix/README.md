@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/longest-common-prefix/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, String, Trie
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 42.1 MB
+- **Runtime:** 0 ms
+- **Memory:** 17.7 MB
 
 ---
 
