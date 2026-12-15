@@ -15,7 +15,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Two Sum](./Python/Easy/1. Two Sum/)
 - [ ] Group Anagrams
 - [ ] Top K Frequent Elements
-- [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
+- [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
 - [ ] Valid Sudoku
 - [ ] Encode and Decode Strings
 - [ ] Longest Consecutive Sequence
