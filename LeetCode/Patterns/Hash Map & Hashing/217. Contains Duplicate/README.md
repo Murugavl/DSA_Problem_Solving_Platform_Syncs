@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/contains-duplicate/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Hash Table, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 19 ms
-- **Memory:** 59.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
