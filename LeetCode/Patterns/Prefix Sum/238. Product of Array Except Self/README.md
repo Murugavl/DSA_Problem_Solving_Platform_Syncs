@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/product-of-array-except-self/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 56.6 MB
+- **Runtime:** 18 ms
+- **Memory:** 23.3 MB
 
 ---
 
