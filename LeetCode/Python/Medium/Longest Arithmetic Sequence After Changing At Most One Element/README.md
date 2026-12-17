@@ -1,6 +1,6 @@
 # 📝 Longest Arithmetic Sequence After Changing At Most One Element (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element)
+🔗 [Problem Link](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/?envType=daily-question&envId=2026-12-17)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
