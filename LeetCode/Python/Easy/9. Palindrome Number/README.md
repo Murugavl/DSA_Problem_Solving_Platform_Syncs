@@ -8,8 +8,8 @@
 Math
 
 ### 🚀 Performance
-- **Runtime:** 16 ms
-- **Memory:** 17.8 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
