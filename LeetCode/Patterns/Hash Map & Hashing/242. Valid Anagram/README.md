@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/valid-anagram/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Hash Table, String, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 44.8 MB
+- **Runtime:** 14 ms
+- **Memory:** 19.1 MB
 
 ---
 
