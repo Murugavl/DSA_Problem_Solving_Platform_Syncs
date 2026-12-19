@@ -1,6 +1,6 @@
 # 📝 Check If String Is a Prefix of Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array)
+🔗 [Problem Link](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/?envType=daily-question&envId=2026-12-19)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
