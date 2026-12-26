@@ -6,7 +6,7 @@ class Solution:
         
         res = []
         for i, j in freq.items():
-            if j == 1:
+            if j % 2 == 1:
                 res.append(i)
         
         return sorted(res)
